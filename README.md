@@ -40,14 +40,34 @@ uv run inegi-mcp --transport streamable-http --host 127.0.0.1 --port 8000
 ```json
 {
   "mcpServers": {
-    "inegi": {
-      "command": "uv",
-      "args": ["--directory", "/home/stinkyyy/dev/inegi-mcp", "run", "inegi-mcp"],
-      "env": {
-        "INEGI_TOKEN": "",
-        "INEGI_SAKBE_TOKEN": ""
-      }
+    "inegi-mcp": {
+      "command": "/home/stinkyyy/dev/inegi-mcp/.venv/bin/inegi-mcp",
+      "args": []
     }
   }
 }
 ```
+
+## Bundled Agent Skills (`skills/`)
+
+This repository ships 4 cross-host agent skills designed specifically to pair with `inegi-mcp`:
+
+| Skill | Purpose |
+| :--- | :--- |
+| `mx-site-selection` | Score Mexican municipalities & micro-radii using Censo 2020 ITER purchasing-power proxies, DENUE competitor saturation, and SAKBÉ corridors |
+| `mx-microdata-economist` | Enforce expansion weights (`factor`, `fac_tri`, `fac_hog`/`fac_ele`/`fac_del`) & universe filters for ENIGH, ENOE, ENVIPE, and Censos Económicos |
+| `mx-osint-footprint` | Two-hop `nom_estab` → `raz_social` corporate network mapping, industrial park rosters, and headcount bracket estimation in `denue_bulk` |
+| `mx-geo-viz` | Export DuckDB geospatial queries to RFC 7946 GeoJSON and zero-key standalone dark-mode MapLibre HTML maps |
+
+Install all 4 skills locally across `~/.agents/skills/`, `~/.claude/skills/`, and `~/.gemini/config/skills/`:
+
+```bash
+./scripts/install-skills.sh
+```
+
+Or install from GitHub via the skills CLI:
+
+```bash
+npx skills add stinkyyyyy/inegi-mcp
+```
+
