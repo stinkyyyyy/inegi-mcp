@@ -31,9 +31,6 @@ inegi-mcp = "inegi_mcp.server:main"
 [tool.hatch.build.targets.wheel]
 packages = ["src/inegi_mcp"]
 
-[tool.hatch.build.targets.wheel.force-include]
-"src/inegi_mcp/data" = "inegi_mcp/data"
-
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
