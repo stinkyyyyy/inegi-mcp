@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174709.svg)](https://doi.org/10.5281/zenodo.25174709)
+
 # inegi-mcp
 
 Zero-token-first hybrid **Model Context Protocol (MCP)** server for **INEGI** (Instituto Nacional de Estadística y Geografía de México).
