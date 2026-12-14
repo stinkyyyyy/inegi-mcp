@@ -73,3 +73,18 @@ Or install from GitHub via the skills CLI:
 npx skills add stinkyyyyy/inegi-mcp
 ```
 
+## Citation
+
+If you use `inegi-mcp` in academic research, benchmarks, or agentic workflows, please cite it using the metadata in [`CITATION.cff`](./CITATION.cff) or the BibTeX entry below:
+
+```bibtex
+@software{barragan_becerra_2026_inegi_mcp,
+  author    = {{Barragán Becerra}, Hugo Alejandro},
+  title     = {{inegi-mcp: Model Context Protocol (MCP) Server for Mexico's INEGI Statistical Endpoints}},
+  month     = dec,
+  year      = 2026,
+  publisher = {Zenodo},
+  version   = {0.1.0},
+  doi       = {10.5281/zenodo.25174709},
+  url       = {[https://doi.org/10.5281/zenodo.25174709](https://doi.org/10.5281/zenodo.25174709)}
+}
