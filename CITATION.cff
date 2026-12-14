@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+title: "inegi-mcp"
+message: "If you use this software in your research or computational workflows, please cite it using the metadata from this file."
+authors:
+  - family-names: "Barragán Becerra"
+    given-names: "Hugo Alejandro"
+    orcid: "https://orcid.org/0009-0000-4411-8156"
+    city: "Guadalajara"
+    country: "MX"
+abstract: "Open-source Model Context Protocol (MCP) server exposing structured national demographic and socioeconomic endpoints from Mexico's National Institute of Statistics and Geography (INEGI) to autonomous AI agents and computational research pipelines. Designed to standardize schema validation, tool-calling reliability, and reproducible programmatic ingestion of heterogeneous public-sector statistical APIs."
+keywords:
+  - "Model Context Protocol"
+  - "MCP"
+  - "INEGI"
+  - "Computational Discovery"
+  - "Agentic Workflows"
+  - "Public-Sector Data"
+  - "Applied Data Science"
+repository-code: "https://github.com/stinkyyyyy/inegi-mcp"
+url: "https://github.com/stinkyyyyy/inegi-mcp"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-12-13"
