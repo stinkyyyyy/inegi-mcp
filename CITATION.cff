@@ -19,6 +19,10 @@ keywords:
   - "Applied Data Science"
 repository-code: "https://github.com/stinkyyyyy/inegi-mcp"
 url: "https://github.com/stinkyyyyy/inegi-mcp"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25174709"
+    description: "Concept DOI for all versions of inegi-mcp"
 license: "MIT"
 version: "0.1.0"
 date-released: "2026-12-13"
